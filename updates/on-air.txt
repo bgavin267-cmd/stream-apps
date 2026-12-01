@@ -1,3 +1,3 @@
-version 1.2.0
-url https://github.com/bgavin267-cmd/stream-apps/releases/download/on-air-v1.2.0/on-air-update-1.2.0.zip
-sha256 85d6ecc18b230062270d8135562b2b679c871ed798fda8e18f52eccf219ac984
+version 1.2.1
+url https://github.com/bgavin267-cmd/stream-apps/releases/download/on-air-v1.2.1/on-air-update-1.2.1.zip
+sha256 d626379447ee9fc791cbf0b99a22f72d35ecafcd75bac226c88cbe85c372e903
