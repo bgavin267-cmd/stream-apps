@@ -1,0 +1,3 @@
+version 1.5.0
+url https://github.com/bgavin267-cmd/stream-apps/releases/download/multistream-v1.5.0/multistream-update-1.5.0.zip
+sha256 9fe839ffe608751aaed6902785175e0ebf488d8b9c355cdba77089653f9b6454
